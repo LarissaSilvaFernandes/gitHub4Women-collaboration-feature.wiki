@@ -3,7 +3,7 @@
 #### Collaboration Feature
 
 A "Collaboration Feature" se refere a um conjunto de ferramentas e funcionalidades que facilitam a colaboração entre os membros de uma equipe que trabalham em um projeto em conjunto. No contexto do GitHub, a Collaboration Feature (Recurso de Colaboração) inclui recursos como `pull requests`, `branches`, `issues` e `discussions`, que permitem aos desenvolvedores trabalhar juntos de forma eficiente e colaborativa. Essas ferramentas permitem que os membros da equipe revisem, discutam e contribuam com o código fonte do projeto de maneira estruturada e organizada, melhorando a qualidade do trabalho e facilitando a comunicação entre os colaboradores.
-
+![](https://stackify.com/wp-content/uploads/2018/06/Managing-Teams-and-Organizations-in-GitHub-881x441-1.png)
 ---
 
 ### Desenvolvimento colaborativo
